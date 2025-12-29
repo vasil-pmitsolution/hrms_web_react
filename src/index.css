@@ -1,0 +1,132 @@
+:root {
+  /* Colors from design */
+  --primary-color: #6C018A;
+  --background-color: #FFFFFF;
+  --text-primary: #181324;
+  --text-secondary: #7C7A85;
+  --text-placeholder: #95929A;
+  --border-color: #E2E8F0;
+  --divider-color: #E5E6E3;
+  --primary-foreground: #F8FAFC;
+  --success-color: #00AD56;
+  --success-light-color: #00BE5F;
+  --danger-color: #F04438;
+  --primary-light: #F0E6F3;
+  --primary-dark: #00183C;
+  /* approx from 0xE500183C */
+  --neutral-gray: #71717A;
+  --warning-color: #F59E0B;
+  --neutral-light: #F8FAFC;
+
+  /* Gradients */
+  --primary-gradient: linear-gradient(135deg, #74138F 0%, #41184D 100%);
+  --splash-gradient: linear-gradient(135deg, #6C018A 0%, #4B3783 100%);
+
+  /* Font */
+  --font-family: 'Figtree', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--background-color);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+
+  70% {
+    transform: scale(0.9);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(108, 1, 138, 0.4);
+  }
+
+  70% {
+    box-shadow: 0 0 0 10px rgba(108, 1, 138, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(108, 1, 138, 0);
+  }
+}
