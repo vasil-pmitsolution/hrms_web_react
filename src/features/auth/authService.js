@@ -2,7 +2,7 @@ import { API_URLS } from '../../core/api/apiConstants';
 
 export const login = async (phone, password) => {
     try {
-        const response = await fetch(API_URLS.login, {
+        const response = await fetch("https://hrms.easybilling.co.in/api/user-panel/auth/login", {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
